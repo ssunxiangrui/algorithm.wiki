@@ -5,3 +5,5 @@ Welcome to the algorithm wiki!
 2024-4-9：创建 `链式前向星存图.cpp` 
 
 2024-4-10：创建 `树的重心.cpp`
+
+2024-4-13：创建 `树的直径.cpp`
